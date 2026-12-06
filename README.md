@@ -1,36 +1,19 @@
-# Hack Notes
-This is my Hack Notes repository.
+# naosinfosec.com
 
-## Run in local
+## HackTheBox
 
-First install ruby.
+- [HTB Squashed](hackthebox/2023-03-05-htb-Squashed.md)
+- [HTB Mongod](hackthebox/2022-10-01-htb-mongod.md)
+- [HTB Responder](hackthebox/2022-08-04-htb-responder.md)
+- [HTB Redeemer](hackthebox/2022-08-04-htb-redeemer.md)
+- [HTB Late](hackthebox/2022-08-03-htb-late.md)
+- [HTB Antique](hackthebox/2022-08-03-htb-antique.md)
 
-    sudo pacman -S ruby base-devel ruby-erb
+## Tools
 
-Then check the version
-
-    ruby -v
-
-Now ensure that it is in path, include in .bashrc or .zshrc
-
-    export PATH="/home/<user>/.local/share/gem/ruby/3.4.0/bin:$PATH"
-
-Install the bundler
-
-    gem install bundler
-
-Make bundle work with local setup noroot
-
-    bundle config set --global path "$HOME/.bundle"
-
-Now, ensure you are in the folder project
-
-    cd <jekyll-project>
-
-Install the gems
-
-    bundle install
-
-And run
-
-    bundle exec jekyll serve
+- [Useful commands](tools/2023-03-25-useful-commands.md)
+- [fcrackzip](tools/2022-10-29-fcrackzip.md)
+- [Hydra](tools/2022-08-03-hydra-attacks.md)
+- [Tools for eth hacking](tools/tools.md)
+- [Decompile Python with Uncompyle6](tools/2022-10-16-uncompyle6.md)
+- [Building Python for Windows with Wine](tools/2022-08-03-wine.md)

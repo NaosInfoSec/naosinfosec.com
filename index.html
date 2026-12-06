@@ -1,20 +1,45 @@
----
-layout: default
-title: Home
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>naosinfosec.com</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8997472484716656"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="top"><a href="#/">Home</a></nav>
+    <div id="app">Loading…</div>
 
-<h1>naosinfosec.com</h1>
-<p></p>
-<ul>
-{% for category in site.categories %}
-<h2>{{ category[0] }}</h2>
-        <ul>
-        {% for post in category[1] %}
-                <li>
-                <a href="{{ post.url }}">{{ post.title }}</a>
-                </li>
-        {% endfor %}
-        </ul>
-{% endfor %}
-
-</ul>
+    <script>
+      window.$docsify = {
+        name: '',              // sin cabecera de proyecto
+        loadSidebar: true,
+        loadSidebar: 'README.md',
+        hideSidebar: true,
+        autoHeader: true,
+        auto2top: false,
+        relativePath: true,
+        noCompileLinks: [],
+        themeColor: '',
+        // quita el front matter YAML de tus .md si lo conservas
+        plugins: [
+          function (hook) {
+            hook.beforeEach(function (md) {
+              return md.replace(/^---[\s\S]*?\n---\n/, '');
+            });
+            hook.doneEach(function () {
+              // título de la pestaña = primer <h1>
+              var h1 = document.querySelector('.markdown-section h1');
+              document.title = (h1 ? h1.textContent + ' · ' : '') + 'naosinfosec.com';
+            });
+          }
+        ]
+      };
+    </script>
+    <script src="assets/js/docsify-4.13.1.min.js"></script>
+    </div>
+</body>
+</html>

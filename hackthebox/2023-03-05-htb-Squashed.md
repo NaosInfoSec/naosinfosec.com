@@ -1,14 +1,4 @@
----
-title: HTB Squashed
-date: 2023-03-05 22:22:00 +0800
-categories: [HackTheBox]
-tags: [Network,Vulnerability Assessment,Common Services,Authentication,Apache,X11,NFS,Reconnaissance,User Enumeration,Impersonation,Arbitrary File Upload,HTB]
-pin: false
-author: GRX6
-layout: post
----
-
-![Antique](https://www.hackthebox.com/storage/avatars/2b64823934eb46f2c531a0b650a03d60.png)
+# Squashed
 
 ## Reconnaissance/Intelligence Gathering
 
