@@ -1,4 +1,12 @@
-# Antique
+---
+title: HTB Antique
+date: 2022-08-03 20:55:00 +0800
+categories: [HackTheBox]
+tags: []
+pin: false
+author: GRX6
+layout: post
+---
 
 ![Antique](https://www.hackthebox.com/storage/avatars/b966fca9d30da209a90dffad5f390acf.png)
 

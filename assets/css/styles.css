@@ -53,6 +53,59 @@ img {
     max-width: 500px;
 }
 
+/* Syntax highlighting (Rouge) */
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .ch,
+.highlight .cs, .highlight .cp, .highlight .cpf {
+    color: #616E88;
+    font-style: italic;
+}
+
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp,
+.highlight .kr, .highlight .kt, .highlight .kc,
+.highlight .o, .highlight .ow {
+    color: #81A1C1;
+}
+
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb,
+.highlight .sc, .highlight .sd, .highlight .se, .highlight .sh,
+.highlight .si, .highlight .sx, .highlight .sr, .highlight .ss {
+    color: var(--nord14);
+}
+
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh,
+.highlight .mo, .highlight .il {
+    color: #B48EAD;
+}
+
+.highlight .nf, .highlight .fm, .highlight .nc, .highlight .nd {
+    color: var(--nord8);
+}
+
+.highlight .nb, .highlight .bp, .highlight .nv, .highlight .vi,
+.highlight .vg, .highlight .vc {
+    color: #8FBCBB;
+}
+
+.highlight .p {
+    color: #ECEFF4;
+}
+
+/* Shell prompt and command output in console blocks */
+.highlight .gp {
+    color: #81A1C1;
+    user-select: none;
+}
+
+.highlight .go {
+    color: var(--nord4);
+}
+
+.post-meta {
+    margin-top: -12px;
+    color: #616E88;
+    font-size: 0.9em;
+}
+
 h1,
 h2,
 h3,

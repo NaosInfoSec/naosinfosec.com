@@ -1,4 +1,12 @@
-# Squashed
+---
+title: HTB Squashed
+date: 2023-03-05 20:55:00 +0800
+categories: [HackTheBox]
+tags: []
+pin: false
+author: GRX6
+layout: post
+---
 
 ## Reconnaissance/Intelligence Gathering
 

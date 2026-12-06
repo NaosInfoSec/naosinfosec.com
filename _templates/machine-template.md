@@ -1,5 +1,5 @@
 ---
-title: HTB <Machine>
+title: HTB MachineName
 date: 2099-08-03 20:55:00 +0800
 categories: [HackTheBox]
 tags: []
@@ -8,9 +8,7 @@ author: GRX6
 layout: post
 ---
 
-# <Machine>
-
-![<Machine>](<avatar_url>)
+![MachineName](AVATAR_URL)
 
 | Field      | Value                                   |
 | ---------- | --------------------------------------- |

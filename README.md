@@ -1,23 +1,11 @@
 # naosinfosec.com
 
-Welcome! This is my personal notebook on offensive security and ethical hacking. Here I collect write-ups of the HackTheBox machines I solve, along with notes on the tools and commands I use along the way.
+Source of [naosinfosec.com](https://naosinfosec.com), my personal notebook on offensive security and ethical hacking: HackTheBox write-ups, tools and useful commands.
 
-Everything here is for educational purposes and authorized environments only.
+The site is built with Jekyll by a GitHub Action (`.github/workflows/pages.yml`) and deployed to GitHub Pages on every push to `main`.
 
-## HackTheBox
+## Writing a new post
 
-- [HTB Squashed](hackthebox/2023-03-05-htb-Squashed.md)
-- [HTB Mongod](hackthebox/2022-10-01-htb-mongod.md)
-- [HTB Responder](hackthebox/2022-08-04-htb-responder.md)
-- [HTB Redeemer](hackthebox/2022-08-04-htb-redeemer.md)
-- [HTB Late](hackthebox/2022-08-03-htb-late.md)
-- [HTB Antique](hackthebox/2022-08-03-htb-antique.md)
-
-## Tools
-
-- [Useful commands](tools/2023-03-25-useful-commands.md)
-- [fcrackzip](tools/2022-10-29-fcrackzip.md)
-- [Hydra](tools/2022-08-03-hydra-attacks.md)
-- [Tools for eth hacking](tools/2022-10-16-tools.md)
-- [Decompile Python with Uncompyle6](tools/2022-10-16-uncompyle6.md)
-- [Building Python for Windows with Wine](tools/2022-08-03-wine.md)
+1. Copy `_templates/machine-template.md` into `hackthebox/` (or write a new file in `tools/`), named `YYYY-MM-DD-name.md`.
+2. Fill in the front matter (`title`, `date`) and the sections.
+3. Push to `main`. The post appears on the home page automatically, newest first.
