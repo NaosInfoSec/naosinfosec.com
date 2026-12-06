@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Redirect old docsify links (/#/hackthebox/post) to the new pages (/hackthebox/post/)
+    (function () {
+      var h = location.hash;
+      if (h.indexOf('#/') === 0) {
+        var p = h.slice(2).split('?')[0].replace(/\.md$/, '');
+        location.replace('/' + (p ? p.replace(/\/?$/, '/') : ''));
+      }
+    })();
+  </script>
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8997472484716656"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="top"><a href="{{ '/' | relative_url }}">Home</a></nav>
+    <main>
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

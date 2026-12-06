@@ -1,0 +1,35 @@
+title: naosinfosec.com
+description: "Offensive security notebook: HackTheBox write-ups, pentesting tools and useful commands."
+url: https://naosinfosec.com
+lang: en
+author: GRX6
+
+# Pages are served as /folder/post-name/ instead of /folder/post-name.html
+permalink: pretty
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+
+# Links between .md files are rewritten to the generated pages
+relative_links:
+  enabled: true
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: "hackthebox"
+    values:
+      layout: post
+  - scope:
+      path: "tools"
+    values:
+      layout: post
