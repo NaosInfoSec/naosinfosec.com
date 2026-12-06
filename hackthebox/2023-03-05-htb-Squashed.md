@@ -120,18 +120,6 @@ sudo mount -t nfs -o vers=2 10.10.11.191:/home/ross /tmp/tmp.aCuJtaIhO2 -o noloc
 ```
 We can navigate through the files of ross and find the Keepass DB.
 
-
-
-## Internal reconnaissance
-
-## Maintaining access
-
-### Command and Control
-
-## Privilege escalation / lateral movements
-
-## Exfiltration
-
 ## Covering tracks
 
 Not needed as we are talking of a HTB machine...

@@ -18,6 +18,6 @@ Everything here is for educational purposes and authorized environments only.
 - [Useful commands](tools/2023-03-25-useful-commands.md)
 - [fcrackzip](tools/2022-10-29-fcrackzip.md)
 - [Hydra](tools/2022-08-03-hydra-attacks.md)
-- [Tools for eth hacking](tools/tools.md)
+- [Tools for eth hacking](tools/2022-10-16-tools.md)
 - [Decompile Python with Uncompyle6](tools/2022-10-16-uncompyle6.md)
 - [Building Python for Windows with Wine](tools/2022-08-03-wine.md)

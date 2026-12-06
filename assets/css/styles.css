@@ -1,14 +1,52 @@
+/* Nord palette */
+:root {
+    --nord0: #2E3440;   /* background */
+    --nord1: #3B4252;   /* code panels */
+    --nord3: #4C566A;   /* borders */
+    --nord4: #D8DEE9;   /* body text */
+    --nord6: #ECEFF4;   /* bright text */
+    --nord8: #88C0D0;   /* headings */
+    --nord9: #81A1C1;   /* links */
+    --nord14: #A3BE8C;  /* inline code / accents */
+}
+
 /* General Styles */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Source Sans 3', 'Noto Sans', 'Liberation Sans', Arial, sans-serif;
+    font-size: 18px;
     margin: 0;
     padding: 0;
-    background-color: #0B0B0B;
+    background-color: var(--nord0);
+    color: var(--nord4);
+    line-height: 1.6;
 }
 
 pre {
     text-wrap: auto;
-    font-size: large;
+    font-size: 0.9em;
+    color: var(--nord4);
+    background-color: var(--nord1);
+    border: 1px solid var(--nord3);
+    border-radius: 6px;
+    padding: 12px;
+}
+
+pre,
+code {
+    font-family: 'Source Code Pro', 'Noto Sans Mono', 'Liberation Mono', monospace;
+}
+
+code {
+    color: var(--nord14);
+    background-color: var(--nord1);
+    border-radius: 4px;
+    padding: 1px 4px;
+}
+
+pre code {
+    color: inherit;
+    background: none;
+    padding: 0;
 }
 
 img {
@@ -18,18 +56,31 @@ img {
 h1,
 h2,
 h3,
-h4,
-a,
+h4 {
+    color: var(--nord8);
+}
+
+a {
+    color: var(--nord9);
+}
+
+a:hover {
+    color: var(--nord8);
+}
+
 ul,
 li,
-pre,
-em {
-    color: #A0DFA0;
+p {
+    color: var(--nord4);
+}
+
+em,
+strong {
+    color: var(--nord6);
 }
 
 p {
-    text-align: justify;
-    color:#8FBC8F;
+    text-align: left;
 }
 
 .nav {
