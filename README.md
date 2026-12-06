@@ -1,5 +1,9 @@
 # naosinfosec.com
 
+Welcome! This is my personal notebook on offensive security and ethical hacking. Here I collect write-ups of the HackTheBox machines I solve, along with notes on the tools and commands I use along the way.
+
+Everything here is for educational purposes and authorized environments only.
+
 ## HackTheBox
 
 - [HTB Squashed](hackthebox/2023-03-05-htb-Squashed.md)
